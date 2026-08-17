@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_state_list",
+  "source_file": "project MAcros.sas",
+  "source_blob_sha": "01f827f5c4345d3ec7c5a620b16437c5ff834ca6",
+  "source_commit": "db6fef2b449d48d9ae246c5c9729832a6112bca5",
+  "notes": "PROC SQL 'select distinct ... into :ST separated by' (storing a list of values in a macro variable) against a 5-row mock sample of p.mg_state. libname p aliased to WORK as in t002."
+}

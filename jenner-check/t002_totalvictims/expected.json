@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T10:30:00Z",
+  "_captured_run_id": "r_3d2227b06fad4f7e86aac5a6bf81854a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote p.gunviolence_mass (16 rows, 4 columns).",
+    "NOTE: Table p.Totalvictims created.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

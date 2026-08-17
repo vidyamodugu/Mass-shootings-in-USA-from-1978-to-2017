@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_freq_range",
+  "source_file": "project MAcros.sas",
+  "source_blob_sha": "01f827f5c4345d3ec7c5a620b16437c5ff834ca6",
+  "source_commit": "db6fef2b449d48d9ae246c5c9729832a6112bca5",
+  "notes": "PROC FREQ with a %eval-computed macro-variable date range (lastyear/thisyear) driving the WHERE clause, against a 9-row mock sample of p.gunviolence_mass. Title's unterminated quote in the original was closed; libname p aliased to WORK as in t002."
+}

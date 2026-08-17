@@ -1,0 +1,11 @@
+                                               Total victims for the 1982
+
+
+  Obs     location  gender  year  total_victims
+-----  -----------  ------  ----  -------------
+    1  Miami,FL     M       1982              6
+    2  Anniston,AL  M       1982              4
+    3  PalmBay,FL   F       1982              5
+
+
+Total Victims:       15

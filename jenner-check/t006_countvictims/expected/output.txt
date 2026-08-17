@@ -1,0 +1,4 @@
+year  total_victims  totalvictims
+----  -------------  ------------
+2017             61             2
+2017              4             2
