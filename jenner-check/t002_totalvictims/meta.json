@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_totalvictims",
+  "source_file": "project MAcros.sas",
+  "source_blob_sha": "01f827f5c4345d3ec7c5a620b16437c5ff834ca6",
+  "source_commit": "db6fef2b449d48d9ae246c5c9729832a6112bca5",
+  "notes": "PROC SQL CREATE TABLE + SUM + macro-variable substitution (the &year Totalvictims query) against a 16-row mock sample of p.gunviolence_mass built to match the columns the script selects (year, total_victims, gender, location). libname p pointed at /folders/myfolders/... in the original; aliased to WORK here so the two-level names resolve without an external path."
+}

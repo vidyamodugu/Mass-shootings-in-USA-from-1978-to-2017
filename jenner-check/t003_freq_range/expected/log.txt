@@ -1,0 +1,14 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library P uses 1 concatenated paths.
+NOTE: DATA p.gunviolence_mass
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote p.gunviolence_mass (9 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+THISYEAR=2017 LASTYEAR=2007
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_footnote_total",
+  "source_file": "project MAcros.sas",
+  "source_blob_sha": "01f827f5c4345d3ec7c5a620b16437c5ff834ca6",
+  "source_commit": "db6fef2b449d48d9ae246c5c9729832a6112bca5",
+  "notes": "PROC SQL 'select sum(...) into :total' scalar macro variable feeding TITLE/FOOTNOTE substitution, against a 5-row mock sample of p.gunviolence_mass. libname p aliased to WORK as in t002."
+}

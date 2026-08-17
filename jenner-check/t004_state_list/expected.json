@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T10:30:00Z",
+  "_captured_run_id": "r_e0e1393ea5db4e808ae4522c97917f05",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Macro variable ST = FL,CA,NV,CT,TX",
+    "NOTE: Wrote p.mg_state (5 rows, 1 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
